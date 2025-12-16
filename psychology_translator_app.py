@@ -2,7 +2,6 @@
 import streamlit as st
 import torch
 from transformers import MarianMTModel, MarianTokenizer
-from datasets import load_dataset
 import re
 import time
 import os
