@@ -1,6 +1,5 @@
 streamlit
 torch
 transformers
-datasets
 sentencepiece
 accelerate

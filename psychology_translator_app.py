@@ -2,7 +2,6 @@
 import streamlit as st
 import torch
 from transformers import MarianMTModel, MarianTokenizer
-from transformers import Seq2SeqTrainingArguments, Seq2SeqTrainer, DataCollatorForSeq2Seq
 from datasets import load_dataset
 import re
 import time
