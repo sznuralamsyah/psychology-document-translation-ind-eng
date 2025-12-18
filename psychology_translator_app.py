@@ -120,7 +120,7 @@ with st.sidebar:
     st.markdown(f"""
     <div style='background-color:#{status_color}15; padding:1rem; border-radius:8px; border-left:4px solid #{status_color};'>
         <strong>Status:</strong> {status_text}<br>
-        <strong>Type:</strong> MarianMT ID-EN<br>
+        <strong>Type:</strong> MarianMT Transformer<br>
         <strong>Fine-tuned:</strong> {"Yes" if model_exists else "No"}
     </div>
     """, unsafe_allow_html=True)
@@ -169,7 +169,7 @@ def load_translation_model():
     try:
         if os.path.exists("./marianmt_psychology_final"):
             model_path = "./marianmt_psychology_final"
-            model_type = "Fine-tuned Psychology"
+            model_type = "opus-mt-id-en"
         else:
             model_path = "Helsinki-NLP/opus-mt-id-en"
             model_type = "Pretrained General"
@@ -563,9 +563,9 @@ def main():
         """
         <div style="text-align: center; color: #718096; padding: 1rem;">
             <p>Psychology Document Translation System | 
-            <a href="https://huggingface.co/Helsinki-NLP/opus-mt-id-en" target="_blank">MarianMT Model</a> | 
+            <a href="https://huggingface.co/Helsinki-NLP/opus-mt-id-en" target="_blank">opus-mt-id-en model</a> | 
             Fine-tuned for Psychology | 
-            NLP Project 2024</p>
+            NLP-A Project 2025 Kelompok 2</p>
         </div>
         """,
         unsafe_allow_html=True
